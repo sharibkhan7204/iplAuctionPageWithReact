@@ -1,11 +1,11 @@
 import React from 'react'
 
-const Left = () => {
+const Cardinfo = () => {
   return (
     <div>
-      
+      hello
     </div>
   )
 }
 
-export default Left
+export default Cardinfo

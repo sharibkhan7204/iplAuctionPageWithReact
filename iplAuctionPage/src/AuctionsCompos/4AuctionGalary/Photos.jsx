@@ -1,11 +1,11 @@
 import React from 'react'
 
-const Right = () => {
+const Photos = () => {
   return (
     <div>
-      
+      Galary
     </div>
   )
 }
 
-export default Right
+export default Photos
