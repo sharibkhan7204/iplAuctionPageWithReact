@@ -1,11 +1,11 @@
 import React from 'react'
 
-const Cardinfo = () => {
+const Galary = () => {
   return (
     <div>
-      hello
+      Galary
     </div>
   )
 }
 
-export default Cardinfo
+export default Galary
