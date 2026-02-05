@@ -11,7 +11,11 @@ const ExDetails = () => {
         </div>
         <div className="flex flex-col items-center">
           <div className="h-25 w-25 rounded-full mb-3">
-            <img src="https://documents.iplt20.com/ipl/franchises/1764224710_1731685297_1702465948_KKRroundbig.png" alt="" className="h-full w-full"/>
+            <img
+              src="https://documents.iplt20.com/ipl/franchises/1764224710_1731685297_1702465948_KKRroundbig.png"
+              alt=""
+              className="h-full w-full"
+            />
           </div>
           <p className="text-xl font-semibold text-white mb-3">Cameron Green</p>
           <p className="text-4xl font-bold text-white">₹ 25.20 cr</p>
